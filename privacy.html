@@ -82,13 +82,14 @@ section.card{
 section.card.in{opacity:1;transform:none}
 section.card h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:12px}
 section.card h2 .num{flex:none;width:30px;height:30px;border-radius:9px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:900;box-shadow:0 0 14px rgba(37,99,235,.5)}
-section.card p,section.card li{color:#C7D3E9;font-size:14.5px}
+section.card p,section.card li{color:#C7D3E4;font-size:14.5px}
 section.card ul{padding-inline-start:22px;margin:8px 0}
 section.card li{margin:5px 0}
 section.card li::marker{color:var(--blue)}
 b,strong{color:var(--ink)}
 a.inline{color:var(--blue);text-decoration:none;border-bottom:1px dashed rgba(56,189,248,.5)}
 a.inline:hover{border-bottom-style:solid}
+code.pkg{background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:var(--green);font-family:ui-monospace,Consolas,monospace;font-size:12.5px}
 
 .note{border-radius:12px;padding:12px 16px;margin:12px 0;font-size:13.5px;border:1px solid}
 .note.info{background:rgba(56,189,248,.08);border-color:rgba(56,189,248,.3);color:#BFE7FF}
@@ -153,13 +154,13 @@ footer a:hover{text-decoration:underline}
 
 <div class="wrap">
 
-  <!-- ================= ARABIC ================= -->
+  <!-- ================= العربية ================= -->
   <div id="pageAr">
     <div class="hero">
       <span class="kicker">🔒 <span>وثيقة رسمية للتطبيق</span></span>
       <h1>سياسة الخصوصية</h1>
       <p class="updated">آخر تحديث: <b>7 ديسمبر 2026</b> · تسري على تطبيق «تركيزي اليومي» (FocusFlow) لنظام أندرويد</p>
-      <p class="lede">خصوصيتك جزء من تصميم التطبيق، مش إضافة لاحقة. هالوثيقة بتشرح بالضبط شو بيخزن التطبيق، شو بيشارك، ومع مين — بلغة واضحة وبدون غموض.</p>
+      <p class="lede">خصوصيتك جزء من تصميم التطبيق، وليست إضافة لاحقة. تشرح هذه الوثيقة بدقة ما الذي يخزّنه التطبيق، وما الذي يشاركه، ومع أي جهة — بلغة واضحة وبدون غموض.</p>
     </div>
 
     <div class="layout">
@@ -178,7 +179,7 @@ footer a:hover{text-decoration:underline}
       <article>
         <section class="card" id="ar-s1">
           <h2><span class="num">١</span> نظرة عامة</h2>
-          <p>تطبيق «تركيزي اليومي» (اسم الحزمة: <code style="background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:var(--green)">com.bilal.focusflow</code>) تطبيق إنتاجية مجاني يساعدك على تنظيم جلسات التركيز والمهام والملاحظات. <b>لا يتطلب إنشاء حساب، ولا يجمع اسمك أو بريدك أو موقعك، ولا يرسل أي بيانات شخصية إلى خوادمنا</b> — لأننا ببساطة لا نملك خوادم تجمع بيانات المستخدمين.</p>
+          <p>تطبيق «تركيزي اليومي» (اسم الحزمة: <code class="pkg">com.bilal.focusflow</code>) تطبيق إنتاجية مجاني يساعدك على تنظيم جلسات التركيز والمهام والملاحظات. <b>لا يتطلب إنشاء حساب، ولا يجمع اسمك أو بريدك أو موقعك، ولا يرسل أي بيانات شخصية إلى خوادمنا</b> — لأننا ببساطة لا نملك خوادم تجمع بيانات المستخدمين.</p>
           <div class="note good">✅ كل مهامك وملاحظاتك وإحصائياتك تُحفظ <b>محلياً على جهازك فقط</b> (التخزين الداخلي للتطبيق)، ولا تغادر جهازك أبداً.</div>
         </section>
 
@@ -186,31 +187,31 @@ footer a:hover{text-decoration:underline}
           <h2><span class="num">٢</span> البيانات التي تُحفظ محلياً</h2>
           <ul>
             <li><b>المهام اليومية:</b> نصوص المهام وحالة إنجازها.</li>
-            <li><b>الملاحظات:</b> عناوين ومحتوى الملاحظات التي تكتبها.</li>
-            <li><b>الإحصائيات والسلاسل:</b> عدد جلسات التركيز المكتملة وتواريخها وسلسلة الأيام.</li>
-            <li><b>الإعدادات:</b> تفضيلاتك داخل التطبيق (مثل durations المؤقت والخيارات العامة).</li>
+            <li><b>الملاحظات:</b> عناوين الملاحظات ومحتواها كما تكتبها.</li>
+            <li><b>الإحصائيات والسلاسل:</b> عدد جلسات التركيز المكتملة وتواريخها وسلسلة الأيام المتواصلة.</li>
+            <li><b>الإعدادات:</b> تفضيلاتك داخل التطبيق (مثل مدد المؤقت والخيارات العامة).</li>
           </ul>
           <p>هذه البيانات لا تُرفع ولا تُزامَن ولا تُشارك مع أي جهة. حذف التطبيق أو مسح بياناته من إعدادات النظام يمحوها نهائياً.</p>
         </section>
 
         <section class="card" id="ar-s3">
           <h2><span class="num">٣</span> الإعلانات والأطراف الثالثة</h2>
-          <p>التطبيق مجاني ويعرض <b>شريط إعلان واحد</b> في الشاشة الرئيسية عبر شبكة <b>AdSterra</b> (المعلن/الشبكة الإعلانية التابعة لطرف ثالث). عند تحميل الإعلان، قد تجمع AdSterra تلقائياً بيانات تقنية وفقاً لسياساتها، مثل:</p>
+          <p>التطبيق مجاني ويعرض <b>شريط إعلان واحد</b> في الشاشة الرئيسية عبر شبكة الإعلانات التابعة لطرف ثالث <b>AdSterra</b>. عند تحميل الإعلان، قد تجمع شبكة AdSterra تلقائياً بيانات تقنية وفقاً لسياساتها الخاصة، مثل:</p>
           <ul>
-            <li>عنوان IP التقريبي (لتحديد الدولة/المنطقة وعرض إعلان مناسب).</li>
-            <li>معلومات الجهاز والمتصفح/نظام التشغيل ودقة الشاشة.</li>
-            <li>معرفات إعلانية وملفات تعريف ارتباط (Cookies) لتكرار الإعلان ومنع الاحتيال وقياس الأداء.</li>
+            <li>عنوان IP التقريبي (لتحديد الدولة أو المنطقة وعرض إعلان مناسب).</li>
+            <li>معلومات الجهاز ونظام التشغيل ودقة الشاشة.</li>
+            <li>المعرفات الإعلانية وملفات تعريف الارتباط (Cookies) لضبط تكرار الإعلان ومنع الاحتيال وقياس الأداء.</li>
           </ul>
-          <p>نحن لا نرى هذه البيانات ولا نخزنها ولا نتحكم بها؛ تخضع لسياسة خصوصية AdSterra: <a class="inline" href="https://adsterra.com/privacy-policy/" target="_blank" rel="noopener">adsterra.com/privacy-policy</a>. يمكنك مراجعة خيارات التحكم بالإعلانات لديهم في نفس الصفحة.</p>
-          <div class="note info">ℹ️ الأصوات (مطر/غابة/بحر/مقهى) <b>مولّدة داخل الجهاز</b> ولا تُحمّل من الإنترنت، поэтому لا تتضمن أي تتبع. الاتصال بالإنترنت يُستخدم لتحميل الإعلان فقط.</div>
-          <p>باستخدامك التطبيق فإنك توافق على عرض الإعلانات ومعالجة البيانات التقنية الموضحة أعلاه بواسطة شبكة الإعلانات. إن كنت لا توافق، يمكنك التوقف عن استخدام التطبيق أو حذفه.</p>
+          <p>نحن لا نرى هذه البيانات ولا نخزنها ولا نتحكم بها؛ وتخضع لسياسة خصوصية AdSterra: <a class="inline" href="https://adsterra.com/privacy-policy/" target="_blank" rel="noopener">adsterra.com/privacy-policy</a>. ويمكنك مراجعة خيارات التحكم بالإعلانات لديهم في الصفحة نفسها.</p>
+          <div class="note info">ℹ️ الأصوات (مطر، غابة، بحر، مقهى) <b>مولّدة داخل الجهاز</b> ولا تُحمّل من الإنترنت، ولذلك فهي لا تتضمن أي تتبع. الاتصال بالإنترنت يُستخدم لتحميل شريط الإعلان فقط.</div>
+          <p>باستخدامك التطبيق فإنك توافق على عرض الإعلانات وعلى معالجة البيانات التقنية الموضحة أعلاه بواسطة شبكة الإعلانات. وإن كنت لا توافق على ذلك، يمكنك التوقف عن استخدام التطبيق أو حذفه.</p>
         </section>
 
         <section class="card" id="ar-s4">
-          <h2><span class="num">٤</span> الأذونات التي يطلبها التطبيق ولماذا</h2>
+          <h2><span class="num">٤</span> الأذونات التي يطلبها التطبيق وسبب كل منها</h2>
           <table>
             <tr><th>الإذن</th><th>الغرض</th></tr>
-            <tr><td><code>POST_NOTIFICATIONS</code></td><td>إشعار عند انتهاء جلسة التركيز أو الاستراحة (اختياري، يمكنك رفضه).</td></tr>
+            <tr><td><code>POST_NOTIFICATIONS</code></td><td>إشعارك عند انتهاء جلسة التركيز أو الاستراحة (اختياري، ويمكنك رفضه).</td></tr>
             <tr><td><code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code></td><td>ضمان دقة المؤقت وإطلاق الإشعار في وقته حتى مع إغلاق الشاشة.</td></tr>
             <tr><td><code>INTERNET</code></td><td>تحميل شريط الإعلان من شبكة AdSterra فقط.</td></tr>
             <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>التحقق من وجود اتصال قبل محاولة تحميل الإعلان.</td></tr>
@@ -220,14 +221,14 @@ footer a:hover{text-decoration:underline}
 
         <section class="card" id="ar-s5">
           <h2><span class="num">٥</span> الأطفال</h2>
-          <p>التطبيق غير موجّه للأطفال دون سن <b>13 عاماً</b>، ولا نجمع عن عمد أي بيانات منهم. الإعلانات المعروضة عامة ومناسبة للتصنيف العمري العام للتطبيق. إذا كنت ولي أمر وتعتقد أن طفلك استخدم التطبيق وتعرض لمحتوى إعلاني غير مناسب، تواصل معنا (القسم ٩) وسنعمل على معالجة الأمر مع شبكة الإعلانات.</p>
+          <p>التطبيق غير موجّه للأطفال دون سن <b>13 عاماً</b>، ولا نجمع عن عمد أي بيانات منهم. والإعلانات المعروضة عامة ومناسبة للتصنيف العمري العام للتطبيق. وإذا كنت ولي أمر وتعتقد أن طفلك استخدم التطبيق وتعرض لمحتوى إعلاني غير مناسب، فتواصل معنا (القسم ٩) وسنعمل على معالجة الأمر مع شبكة الإعلانات.</p>
         </section>
 
         <section class="card" id="ar-s6">
           <h2><span class="num">٦</span> الاحتفاظ بالبيانات وحذفها</h2>
           <ul>
-            <li><b>بياناتك المحلية:</b> تبقى على جهازك حتى تحذفها بنفسك (حذف مهمة/ملاحظة من داخل التطبيق)، أو تمسح بيانات التطبيق من إعدادات النظام، أو تحذف التطبيق. لا توجد نسخ احتياطية على خوادمنا.</li>
-            <li><b>البيانات التقنية لدى شبكة الإعلانات:</b> تخضع لمدة الاحتفاظ الخاصة بـ AdSterra الموضحة في سياساتها؛.requests الحذف المتعلقة بها تُوجّه إليهم مباشرة.</li>
+            <li><b>بياناتك المحلية:</b> تبقى على جهازك حتى تحذفها بنفسك (حذف مهمة أو ملاحظة من داخل التطبيق)، أو تمسح بيانات التطبيق من إعدادات النظام، أو تحذف التطبيق. ولا توجد نسخ احتياطية منها على خوادمنا.</li>
+            <li><b>البيانات التقنية لدى شبكة الإعلانات:</b> تخضع لمدة الاحتفاظ الخاصة بشبكة AdSterra كما هو موضح في سياساتها، وتُوجَّه طلبات الحذف المتعلقة بها إلى الشبكة مباشرة.</li>
           </ul>
         </section>
 
@@ -235,28 +236,28 @@ footer a:hover{text-decoration:underline}
           <h2><span class="num">٧</span> حقوقك</h2>
           <ul>
             <li><b>الوصول والتعديل:</b> كل بياناتك ظاهرة وقابلة للتعديل داخل التطبيق نفسه.</li>
-            <li><b>الحذف:</b> احذف أي عنصر من داخل التطبيق، أو امسح بيانات التطبيق/احذفه لإزالة كل شيء نهائياً.</li>
+            <li><b>الحذف:</b> احذف أي عنصر من داخل التطبيق، أو امسح بيانات التطبيق أو احذفه لإزالة كل شيء نهائياً.</li>
             <li><b>الاعتراض على الإعلانات:</b> راجع خيارات التحكم لدى AdSterra، أو تواصل معنا لنساعدك في توجيه طلبك.</li>
-            <li><b>الشكاوى:</b> يحق لك تقديم شكوى لدى جهة حماية البيانات المختصة في بلدك إذا كنت تخضع لقوانين مثل GDPR.</li>
+            <li><b>الشكاوى:</b> يحق لك تقديم شكوى لدى جهة حماية البيانات المختصة في بلدك إذا كنت تخضع لقوانين مثل اللائحة الأوروبية GDPR.</li>
           </ul>
         </section>
 
         <section class="card" id="ar-s8">
           <h2><span class="num">٨</span> التغييرات على هذه السياسة</h2>
-          <p>قد نحدّث هذه السياسة عند إضافة ميزات أو تغيير شبكة الإعلانات أو متطلبات المتاجر. سننشر النسخة المحدثة على هذه الصفحة دائماً مع تاريخ «آخر تحديث» أعلى الصفحة، ويعتبر استمرارك في استخدام التطبيق بعد النشر موافقة على النسخة المحدثة. التغييرات الجوهرية (مثل جمع نوع جديد من البيانات) ستُ announced داخل التطبيق أو في ملاحظات التحديث.</p>
+          <p>قد نحدّث هذه السياسة عند إضافة ميزات جديدة أو تغيير شبكة الإعلانات أو استيفاء متطلبات المتاجر. وسننشر النسخة المحدثة على هذه الصفحة دائماً مع تاريخ «آخر تحديث» أعلاه، ويُعد استمرارك في استخدام التطبيق بعد النشر موافقةً على النسخة المحدثة. أما التغييرات الجوهرية (مثل جمع نوع جديد من البيانات) فسيُعلن عنها داخل التطبيق أو في ملاحظات التحديث.</p>
         </section>
 
         <section class="card" id="ar-s9">
           <h2><span class="num">٩</span> التواصل معنا</h2>
           <p>لأي استفسار أو طلب متعلق بالخصوصية، افتح تذكرة في مستودع المشروع على GitHub (قناة الدعم الرسمية للتطبيق):</p>
           <p><a class="inline" href="https://github.com/blalalkfarnt54-glitch/focusflow-landing/issues" target="_blank" rel="noopener">github.com/blalalkfarnt54-glitch/focusflow-landing/issues</a></p>
-          <div class="note warn">⏱️ نرد عادة خلال 7 أيام عمل. يرجى عدم تضمين بيانات حساسة في التذكرة العامة؛ اذكر وسيلة تواصل خاصة وسنرد عليها.</div>
+          <div class="note warn">⏱️ نرد عادة خلال 7 أيام عمل. ويرجى عدم تضمين بيانات حساسة في التذكرة العامة؛ اذكر وسيلة تواصل خاصة وسنرد عليها.</div>
         </section>
       </article>
     </div>
   </div>
 
-  <!-- ================= ENGLISH ================= -->
+  <!-- ================= English ================= -->
   <div id="pageEn" hidden>
     <div class="hero">
       <span class="kicker">🔒 <span>Official app document</span></span>
@@ -281,7 +282,7 @@ footer a:hover{text-decoration:underline}
       <article>
         <section class="card" id="en-s1">
           <h2><span class="num">1</span> Overview</h2>
-          <p>“FocusFlow – Daily Focus” (package name: <code style="background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:var(--green)">com.bilal.focusflow</code>) is a free productivity app for focus sessions, tasks and notes. <b>It requires no account, does not collect your name, email or location, and sends no personal data to our servers</b> — we operate no servers that collect user data.</p>
+          <p>“FocusFlow – Daily Focus” (package name: <code class="pkg">com.bilal.focusflow</code>) is a free productivity app for focus sessions, tasks and notes. <b>It requires no account, does not collect your name, email or location, and sends no personal data to our servers</b> — we operate no servers that collect user data.</p>
           <div class="note good">✅ All tasks, notes and statistics are stored <b>locally on your device only</b> (app internal storage) and never leave it.</div>
         </section>
 
@@ -290,8 +291,8 @@ footer a:hover{text-decoration:underline}
           <ul>
             <li><b>Daily tasks:</b> task text and completion state.</li>
             <li><b>Notes:</b> titles and content you write.</li>
-            <li><b>Statistics & streaks:</b> completed focus sessions, their dates and day streaks.</li>
-            <li><b>Settings:</b> your in-app preferences (timer durations and general options).</li>
+            <li><b>Statistics & streaks:</b> completed focus sessions, their dates and consecutive-day streaks.</li>
+            <li><b>Settings:</b> your in-app preferences (such as timer durations and general options).</li>
           </ul>
           <p>This data is never uploaded, synced or shared. Uninstalling the app or clearing its data in system settings erases it permanently.</p>
         </section>
@@ -301,11 +302,11 @@ footer a:hover{text-decoration:underline}
           <p>The app is free and shows <b>one banner ad</b> on the home screen via the third-party ad network <b>AdSterra</b>. When an ad loads, AdSterra may automatically collect technical data under its own policy, such as:</p>
           <ul>
             <li>Approximate IP address (country/region targeting and relevant ads).</li>
-            <li>Device, browser/OS and screen information.</li>
+            <li>Device, operating-system and screen information.</li>
             <li>Advertising identifiers and cookies for frequency capping, fraud prevention and measurement.</li>
           </ul>
           <p>We do not see, store or control this data; it is governed by AdSterra’s privacy policy: <a class="inline" href="https://adsterra.com/privacy-policy/" target="_blank" rel="noopener">adsterra.com/privacy-policy</a>, where their ad-control options are also described.</p>
-          <div class="note info">ℹ️ Focus sounds (rain/forest/ocean/café) are <b>generated on-device</b> and never streamed, so they involve no tracking. Internet access is used only to load the ad banner.</div>
+          <div class="note info">ℹ️ Focus sounds (rain, forest, ocean, café) are <b>generated on-device</b> and never streamed, so they involve no tracking. Internet access is used only to load the ad banner.</div>
           <p>By using the app you consent to the display of ads and to the technical data processing described above by the ad network. If you do not agree, please stop using or uninstall the app.</p>
         </section>
 
@@ -330,7 +331,7 @@ footer a:hover{text-decoration:underline}
           <h2><span class="num">6</span> Retention & deletion</h2>
           <ul>
             <li><b>Your local data:</b> remains on your device until you delete items in-app, clear app data in system settings, or uninstall. We hold no server-side copies.</li>
-            <li><b>Ad-network technical data:</b> retained per AdSterra’s own policy; deletion requests concerning it should be directed to them.</li>
+            <li><b>Ad-network technical data:</b> retained for the period defined by AdSterra’s own policy; deletion requests concerning it should be directed to the network.</li>
           </ul>
         </section>
 
@@ -340,13 +341,13 @@ footer a:hover{text-decoration:underline}
             <li><b>Access & edit:</b> all your data is visible and editable inside the app itself.</li>
             <li><b>Deletion:</b> delete any item in-app, or clear app data / uninstall to remove everything permanently.</li>
             <li><b>Object to ads:</b> review AdSterra’s control options, or contact us and we will help route your request.</li>
-            <li><b>Complaints:</b> where laws such as GDPR apply, you may lodge a complaint with your local data-protection authority.</li>
+            <li><b>Complaints:</b> where laws such as the GDPR apply, you may lodge a complaint with your local data-protection authority.</li>
           </ul>
         </section>
 
         <section class="card" id="en-s8">
           <h2><span class="num">8</span> Changes to this policy</h2>
-          <p>We may update this policy when features, the ad network, or store requirements change. The updated version is always published on this page with the “Last updated” date above; continued use after publication constitutes acceptance. Material changes (e.g. a new category of collected data) will be announced in-app or in release notes.</p>
+          <p>We may update this policy when features, the ad network, or store requirements change. The updated version is always published on this page with the “Last updated” date above; continued use after publication constitutes acceptance. Material changes (such as a new category of collected data) will be announced in-app or in release notes.</p>
         </section>
 
         <section class="card" id="en-s9">
@@ -436,9 +437,6 @@ footer a:hover{text-decoration:underline}
   document.getElementById('copyBtn').addEventListener('click',function(){
     var url=location.href.split('#')[0];
     function done(){ showToast(lang==='ar'?'تم نسخ الرابط ✅':'Link copied ✅'); }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(url).then(done,function(){ fallback(); });
-    } else { fallback(); }
     function fallback(){
       var t=document.createElement('textarea');
       t.value=url; t.style.position='fixed'; t.style.opacity='0';
@@ -446,6 +444,9 @@ footer a:hover{text-decoration:underline}
       try{ document.execCommand('copy'); done(); }catch(e){ showToast(url); }
       document.body.removeChild(t);
     }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,fallback);
+    } else { fallback(); }
   });
 
   document.getElementById('printBtn').addEventListener('click',function(){ window.print(); });
